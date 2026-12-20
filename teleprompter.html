@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Teleprompter</title>
+<style>
+  body { background:#111; color:#eee; font-family:monospace; margin:0; padding:1rem; }
+  #controles { display:flex; gap:.5rem; margin-bottom:1rem; flex-wrap:wrap; }
+  select, button { font-family:monospace; font-size:1rem; padding:.3rem .6rem; }
+  #teleprompter { display:flex; flex-direction:column; gap:2rem; max-width:900px; margin:0 auto; }
+  .slot.anterior, .slot.siguiente { opacity:.35; }
+  .slot.actual { opacity:1; border-left:3px solid #4af; padding-left:.5rem; }
+  .linea-logica pre { margin:0; font-family:monospace; font-size:1.1rem; line-height:1.3; }
+  .linea-logica pre.acordes { color:#ffd166; }
+  .linea-logica pre.letra { color:#eee; }
+</style>
+</head>
+<body>
+
+<div id="controles">
+  <select id="selector"></select>
+  <button id="iniciar">Iniciar</button>
+  <button id="pausar">Pausar</button>
+  <button id="anterior">Anterior</button>
+  <button id="siguiente">Siguiente</button>
+  <label>Velocidad:
+    <select id="velocidad">
+      <option value="0.5">0.5×</option>
+      <option value="1" selected>1×</option>
+      <option value="1.5">1.5×</option>
+      <option value="2">2×</option>
+    </select>
+  </label>
+</div>
+
+<div id="teleprompter"></div>
+
+<script type="module">
+import { Teleprompter } from "./scripts/teleprompter.js";
+import INDICE from "./scripts/indice.js";
+
+const $ = (id) => document.getElementById(id);
+const selector = $("selector");
+const contenedor = $("teleprompter");
+
+let tp = null;
+
+for (const nombre of INDICE) {
+  const opt = document.createElement("option");
+  opt.value = nombre;
+  opt.textContent = nombre;
+  selector.appendChild(opt);
+}
+
+async function cargarCancion(nombre) {
+  try {
+    const mod = await import(`./scripts/canciones/${nombre}.js`);
+    const c = mod.default;
+    if (tp) tp.pausar();
+    tp = new Teleprompter({ contenedor, cancion: c });
+    tp.montar();
+    $("velocidad").value = "1";
+  } catch (e) {
+    alert(`No se pudo cargar la canción "${nombre}": ${e.message}`);
+  }
+}
+
+selector.addEventListener("change", () => cargarCancion(selector.value));
+$("iniciar").addEventListener("click", () => tp && tp.iniciar());
+$("pausar").addEventListener("click", () => tp && tp.pausar());
+$("anterior").addEventListener("click", () => tp && tp.anterior());
+$("siguiente").addEventListener("click", () => tp && tp.siguiente());
+$("velocidad").addEventListener("change", (e) => tp && tp.setMultiplicador(parseFloat(e.target.value)));
+
+if (INDICE.length > 0) {
+  selector.value = INDICE[0];
+  cargarCancion(INDICE[0]);
+}
+</script>
+</body>
+</html>

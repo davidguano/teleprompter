@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Parsear canción</title>
+<style>
+  body {
+    background: #111;
+    color: #eee;
+    font-family: monospace;
+    margin: 0;
+    padding: 1.5rem;
+  }
+  h1 { color: #ffd166; font-size: 1.4rem; }
+  textarea {
+    width: 100%;
+    font-family: monospace;
+    font-size: .95rem;
+    background: #1a1a1a;
+    color: #eee;
+    border: 1px solid #444;
+    padding: .5rem;
+    box-sizing: border-box;
+  }
+  button, a.boton {
+    font-family: monospace;
+    font-size: 1rem;
+    padding: .4rem .8rem;
+    margin-top: .5rem;
+    margin-right: .5rem;
+    background: #222;
+    color: #eee;
+    border: 1px solid #444;
+    border-radius: 4px;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  button:hover, a.boton:hover { border-color: #4af; background: #2a2a2a; }
+  pre#salida {
+    background: #1a1a1a;
+    border: 1px solid #444;
+    padding: .5rem;
+    overflow: auto;
+    max-height: 400px;
+    font-size: .85rem;
+  }
+</style>
+</head>
+<body>
+
+<h1>Parsear canción</h1>
+
+<textarea id="entrada" rows="18" placeholder="Pega aquí el texto con acordes..."></textarea>
+<div>
+  <button id="parsear">Parsear</button>
+  <a id="descargar" class="boton" style="display:none">Descargar .js</a>
+</div>
+
+<pre id="salida"></pre>
+
+<script type="module">
+import { parseArchivo } from "./scripts/parser.js";
+
+const $ = (id) => document.getElementById(id);
+
+$("parsear").addEventListener("click", () => {
+  try {
+    const res = parseArchivo($("entrada").value);
+    const nombre = (res.titulo || "cancion").toLowerCase().replace(/\s+/g, "_");
+    const js = `export default ${JSON.stringify(res, null, 2)};\n`;
+    $("salida").textContent = js;
+
+    const blob = new Blob([js], { type: "application/javascript" });
+    const a = $("descargar");
+    a.href = URL.createObjectURL(blob);
+    a.download = nombre + ".js";
+    a.style.display = "inline-block";
+
+    if (res.warnings.length) {
+      alert("Avisos:\n" + res.warnings.join("\n"));
+    }
+  } catch (e) {
+    alert("Error: " + e.message);
+  }
+});
+</script>
+</body>
+</html>
