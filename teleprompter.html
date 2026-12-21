@@ -58,7 +58,15 @@ async function cargarCancion(nombre) {
     const mod = await import(`./scripts/canciones/${nombre}.js`);
     const c = mod.default;
     if (tp) tp.pausar();
-    tp = new Teleprompter({ contenedor, cancion: c });
+    tp = new Teleprompter({
+      contenedor,
+      cancion: c,
+      onCambioLinea: (i, linea) => {
+        const span = document.getElementById("tiempo-linea");
+        if (linea) span.textContent = `${linea.segundos}s`;
+        else span.textContent = "";
+      }
+    });
     tp.montar();
     $("velocidad").value = "1";
   } catch (e) {
