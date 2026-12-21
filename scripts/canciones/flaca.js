@@ -1,13 +1,87 @@
 export default {
   "titulo": "Flaca",
   "segundosPorLinea": 4.37,
-  "overrides": {},
+  "overrides": {
+    "1": 17.48
+  },
   "lineasLogicas": [
     {
       "indice": 1,
+      "acordes": "G     B7     Em     C     G     D     G     D",
+      "letra": "",
+      "segundos": 17.48,
+      "acordesParseados": [
+        {
+          "acordeRaw": "G",
+          "acordeEsp": "SOL",
+          "col": 0,
+          "ancla": "gap",
+          "indice": -1,
+          "offset": 0
+        },
+        {
+          "acordeRaw": "B7",
+          "acordeEsp": "SI7",
+          "col": 6,
+          "ancla": "gap",
+          "indice": -1,
+          "offset": 0
+        },
+        {
+          "acordeRaw": "Em",
+          "acordeEsp": "MIm",
+          "col": 13,
+          "ancla": "gap",
+          "indice": -1,
+          "offset": 0
+        },
+        {
+          "acordeRaw": "C",
+          "acordeEsp": "DO",
+          "col": 20,
+          "ancla": "gap",
+          "indice": -1,
+          "offset": 0
+        },
+        {
+          "acordeRaw": "G",
+          "acordeEsp": "SOL",
+          "col": 26,
+          "ancla": "gap",
+          "indice": -1,
+          "offset": 0
+        },
+        {
+          "acordeRaw": "D",
+          "acordeEsp": "RE",
+          "col": 32,
+          "ancla": "gap",
+          "indice": -1,
+          "offset": 0
+        },
+        {
+          "acordeRaw": "G",
+          "acordeEsp": "SOL",
+          "col": 38,
+          "ancla": "gap",
+          "indice": -1,
+          "offset": 0
+        },
+        {
+          "acordeRaw": "D",
+          "acordeEsp": "RE",
+          "col": 44,
+          "ancla": "gap",
+          "indice": -1,
+          "offset": 0
+        }
+      ]
+    },
+    {
+      "indice": 2,
       "acordes": "G              B7",
       "letra": "Flaca, no me claves",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -28,10 +102,10 @@ export default {
       ]
     },
     {
-      "indice": 2,
+      "indice": 3,
       "acordes": "Em               C",
       "letra": "tus puñales, por la espalda",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "Em",
@@ -52,10 +126,10 @@ export default {
       ]
     },
     {
-      "indice": 3,
+      "indice": 4,
       "acordes": "G               D",
       "letra": "tan profundo, no me duelen",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -76,10 +150,10 @@ export default {
       ]
     },
     {
-      "indice": 4,
+      "indice": 5,
       "acordes": "G    D",
       "letra": "no me hacen mal.",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -100,10 +174,10 @@ export default {
       ]
     },
     {
-      "indice": 5,
+      "indice": 6,
       "acordes": "G",
       "letra": "",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -116,10 +190,10 @@ export default {
       ]
     },
     {
-      "indice": 6,
+      "indice": 7,
       "acordes": "G              B7",
       "letra": "Lejos, en el centro",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -140,10 +214,10 @@ export default {
       ]
     },
     {
-      "indice": 7,
+      "indice": 8,
       "acordes": "Em          C",
       "letra": "de la tierra, las raíces",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "Em",
@@ -164,10 +238,10 @@ export default {
       ]
     },
     {
-      "indice": 8,
+      "indice": 9,
       "acordes": "G            D",
       "letra": "del amor, donde estaban",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -188,10 +262,10 @@ export default {
       ]
     },
     {
-      "indice": 9,
+      "indice": 10,
       "acordes": "G    D",
       "letra": "quedarán.",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -212,10 +286,10 @@ export default {
       ]
     },
     {
-      "indice": 10,
+      "indice": 11,
       "acordes": "G",
       "letra": "",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -228,10 +302,10 @@ export default {
       ]
     },
     {
-      "indice": 11,
+      "indice": 12,
       "acordes": "G                        B7",
       "letra": "Entre no me olvides me dejé nuestros abriles",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -252,10 +326,10 @@ export default {
       ]
     },
     {
-      "indice": 12,
+      "indice": 13,
       "acordes": "Em                     C",
       "letra": "olvidados, en el fonde del placard",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "Em",
@@ -276,10 +350,10 @@ export default {
       ]
     },
     {
-      "indice": 13,
+      "indice": 14,
       "acordes": "G                        D",
       "letra": "en el cuarto de invitados, eran tiempos dorados",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -300,10 +374,10 @@ export default {
       ]
     },
     {
-      "indice": 14,
+      "indice": 15,
       "acordes": "G      D",
       "letra": "un pasado mejor.",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -324,10 +398,10 @@ export default {
       ]
     },
     {
-      "indice": 15,
+      "indice": 16,
       "acordes": "G                             B7",
       "letra": "Aunque casi me equivoco y te digo poco a poco",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -348,10 +422,10 @@ export default {
       ]
     },
     {
-      "indice": 16,
+      "indice": 17,
       "acordes": "Em                     C",
       "letra": "no me mientas, no me digas la verdad",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "Em",
@@ -372,10 +446,10 @@ export default {
       ]
     },
     {
-      "indice": 17,
+      "indice": 18,
       "acordes": "G                     D",
       "letra": "no te quedes callada, no levantes la voz",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -396,10 +470,10 @@ export default {
       ]
     },
     {
-      "indice": 18,
+      "indice": 19,
       "acordes": "G       D",
       "letra": "ni me pidas perdón.",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -420,10 +494,10 @@ export default {
       ]
     },
     {
-      "indice": 19,
+      "indice": 20,
       "acordes": "G",
       "letra": "",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -436,10 +510,10 @@ export default {
       ]
     },
     {
-      "indice": 20,
+      "indice": 21,
       "acordes": "G                            B7",
       "letra": "Aunque casi te confieso yo también he sido un",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -460,10 +534,10 @@ export default {
       ]
     },
     {
-      "indice": 21,
+      "indice": 22,
       "acordes": "Em                C",
       "letra": "perro compañero, un perro ideal",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "Em",
@@ -484,10 +558,10 @@ export default {
       ]
     },
     {
-      "indice": 22,
+      "indice": 23,
       "acordes": "G                    D",
       "letra": "que aprendió a ladrar y a volver al hogar",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -508,10 +582,10 @@ export default {
       ]
     },
     {
-      "indice": 23,
+      "indice": 24,
       "acordes": "G      D",
       "letra": "para poder comer.",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -532,10 +606,10 @@ export default {
       ]
     },
     {
-      "indice": 24,
+      "indice": 25,
       "acordes": "G",
       "letra": "",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -548,10 +622,10 @@ export default {
       ]
     },
     {
-      "indice": 25,
+      "indice": 26,
       "acordes": "G              B7",
       "letra": "Flaca, no me claves",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -572,10 +646,10 @@ export default {
       ]
     },
     {
-      "indice": 26,
+      "indice": 27,
       "acordes": "Em               C",
       "letra": "tus puñales, por la espalda",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "Em",
@@ -596,10 +670,10 @@ export default {
       ]
     },
     {
-      "indice": 27,
+      "indice": 28,
       "acordes": "G               D",
       "letra": "tan profundo, no me duelen",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -620,10 +694,10 @@ export default {
       ]
     },
     {
-      "indice": 28,
+      "indice": 29,
       "acordes": "G    D",
       "letra": "no me hacen mal.",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -644,10 +718,10 @@ export default {
       ]
     },
     {
-      "indice": 29,
+      "indice": 30,
       "acordes": "G",
       "letra": "",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -660,10 +734,10 @@ export default {
       ]
     },
     {
-      "indice": 30,
+      "indice": 31,
       "acordes": "G              B7",
       "letra": "Lejos, en el centro",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -684,10 +758,10 @@ export default {
       ]
     },
     {
-      "indice": 31,
+      "indice": 32,
       "acordes": "Em          C",
       "letra": "de la tierra, las raíces",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "Em",
@@ -708,10 +782,10 @@ export default {
       ]
     },
     {
-      "indice": 32,
+      "indice": 33,
       "acordes": "G            D",
       "letra": "del amor, donde estaban",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
@@ -732,10 +806,10 @@ export default {
       ]
     },
     {
-      "indice": 33,
+      "indice": 34,
       "acordes": "G    D",
       "letra": "quedarán.",
-      "segundos": 4.5,
+      "segundos": 4.37,
       "acordesParseados": [
         {
           "acordeRaw": "G",
