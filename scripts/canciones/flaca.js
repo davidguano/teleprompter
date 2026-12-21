@@ -1,6 +1,6 @@
 export default {
   "titulo": "Flaca",
-  "segundosPorLinea": 4.5,
+  "segundosPorLinea": 4.37,
   "overrides": {},
   "lineasLogicas": [
     {
